@@ -1,0 +1,63 @@
+
+file=master.pptx size_bytes=80645 limit_bytes=20000000
+main_type=application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+size_emu=12192000x6858000 inches=13.3333x7.5000 slides=16 masters=1 layouts=16
+theme_colors=12 dk1=1A1A1A lt1=FFFFFF dk2=0F2A43 lt2=E9EEF2 accent1=1B7F79 accent2=E8B34B accent3=E4572E accent4=7FB3D5 accent5=2E5E4E accent6=5A6C7D hlink=B5654D folHlink=C9A227
+  01 Cover                 body=3, title=1, ftr=1, sldNum=1
+  02 Agenda                body=13, title=1, ftr=1, sldNum=1
+  03 Section divider       body=2, title=1, ftr=1, sldNum=1
+  04 Title and content     body=8, title=1, ftr=1, sldNum=1
+  05 Two columns           body=7, title=1, ftr=1, sldNum=1
+  06 Member journey        body=10, title=1, ftr=1, sldNum=1
+  07 KPI overview          body=10, title=1, ftr=1, sldNum=1
+  08 Column chart          body=4, title=1, chart=1, ftr=1, sldNum=1
+  09 Line chart            body=4, title=1, chart=1, ftr=1, sldNum=1
+  10 Pricing table         body=2, title=1, tbl=1, ftr=1, sldNum=1
+  11 Timeline              body=13, title=1, ftr=1, sldNum=1
+  12 Member quote          body=3, title=1, ftr=1, sldNum=1
+  13 Team                  body=13, title=1, ftr=1, sldNum=1
+  14 Action plan           body=13, title=1, ftr=1, sldNum=1
+  15 Brand palette         body=25, title=1, ftr=1, sldNum=1
+  16 Closing               body=3, title=1, ftr=1, sldNum=1
+native_charts=2 embedded_workbooks=2 native_tables=1 non_placeholder_slide_objects=0
+in_memory_edit_roundtrip=OK text_placeholders=165 slides=16
+
+file=master.potx size_bytes=80649 limit_bytes=20000000
+main_type=application/vnd.openxmlformats-officedocument.presentationml.template.main+xml
+template_parts_match_pptx=yes readback=memory-only MIME adaptation
+size_emu=12192000x6858000 inches=13.3333x7.5000 slides=16 masters=1 layouts=16
+theme_colors=12 dk1=1A1A1A lt1=FFFFFF dk2=0F2A43 lt2=E9EEF2 accent1=1B7F79 accent2=E8B34B accent3=E4572E accent4=7FB3D5 accent5=2E5E4E accent6=5A6C7D hlink=B5654D folHlink=C9A227
+  01 Cover                 body=3, title=1, ftr=1, sldNum=1
+  02 Agenda                body=13, title=1, ftr=1, sldNum=1
+  03 Section divider       body=2, title=1, ftr=1, sldNum=1
+  04 Title and content     body=8, title=1, ftr=1, sldNum=1
+  05 Two columns           body=7, title=1, ftr=1, sldNum=1
+  06 Member journey        body=10, title=1, ftr=1, sldNum=1
+  07 KPI overview          body=10, title=1, ftr=1, sldNum=1
+  08 Column chart          body=4, title=1, chart=1, ftr=1, sldNum=1
+  09 Line chart            body=4, title=1, chart=1, ftr=1, sldNum=1
+  10 Pricing table         body=2, title=1, tbl=1, ftr=1, sldNum=1
+  11 Timeline              body=13, title=1, ftr=1, sldNum=1
+  12 Member quote          body=3, title=1, ftr=1, sldNum=1
+  13 Team                  body=13, title=1, ftr=1, sldNum=1
+  14 Action plan           body=13, title=1, ftr=1, sldNum=1
+  15 Brand palette         body=25, title=1, ftr=1, sldNum=1
+  16 Closing               body=3, title=1, ftr=1, sldNum=1
+native_charts=2 embedded_workbooks=2 native_tables=1 non_placeholder_slide_objects=0
+in_memory_edit_roundtrip=OK text_placeholders=165 slides=16
+
+file=guide.pptx size_bytes=30848 limit_bytes=20000000
+main_type=application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml
+size_emu=12192000x6858000 inches=13.3333x7.5000 slides=5 masters=1 layouts=5
+theme_colors=12 dk1=1A1A1A lt1=FFFFFF dk2=0F2A43 lt2=E9EEF2 accent1=1B7F79 accent2=E8B34B accent3=E4572E accent4=7FB3D5 accent5=2E5E4E accent6=5A6C7D hlink=B5654D folHlink=C9A227
+  01 Start here            body=11, title=1, ftr=1, sldNum=1
+  02 Layout index          body=49, title=1, ftr=1, sldNum=1
+  03 Brand                 body=22, title=1, ftr=1, sldNum=1
+  04 Charts and tables     body=11, title=1, ftr=1, sldNum=1
+  05 Final checks          body=15, title=1, ftr=1, sldNum=1
+native_charts=0 embedded_workbooks=0 native_tables=0 non_placeholder_slide_objects=0
+in_memory_edit_roundtrip=OK text_placeholders=118 slides=5
+
+engine=LibreOfficeKit + Poppler screenshots=16 pixels=1920x1080 render_hashes=OK
+decks_and_images_bytes=2038584 limit_bytes=20000000
+VALIDATION PASS
